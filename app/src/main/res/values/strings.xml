@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IFP Siap Instal</string>
+    <string name="widget_description">Daftar unit SIAP DIINSTAL per provinsi, kabupaten/kota, dan kecamatan</string>
+    <string name="widget_empty">Belum ada data.\nKetuk judul untuk mengatur login.</string>
+    <string name="collapse_all">Tutup semua</string>
+    <string name="pass_saved_hint">Password (tersimpan, isi untuk mengganti)</string>
+    <string name="syncing">Menyinkronkan…</string>
+    <string name="pin_manual">Tekan lama homescreen, pilih Widget, lalu IFP Siap Instal</string>
+
+    <string name="export_title">Export gambar</string>
+    <string name="export_empty">Belum ada data. Sinkron dulu dari layar utama.</string>
+    <string name="rendering">Membuat gambar…</string>
+    <string name="nothing_selected">Pilih minimal satu sekolah</string>
+    <string name="oom">memori tidak cukup, coba resolusi lebih rendah atau pilih lebih sedikit wilayah</string>
+    <string name="render_failed">Gagal membuat gambar: %1$s</string>
+    <string name="saved_n">%1$d gambar disimpan di galeri (Pictures/IFP)</string>
+    <string name="save_failed">Gagal menyimpan ke galeri</string>
+    <string name="share_title">Bagikan gambar</string>
+
+    <string-array name="resolutions">
+        <item>Standar (1200 px)</item>
+        <item>Tinggi (1800 px)</item>
+        <item>Sangat tinggi (2400 px)</item>
+    </string-array>
+
+    <string-array name="intervals">
+        <item>Tiap 5 menit</item>
+        <item>Tiap 15 menit</item>
+        <item>Tiap 30 menit</item>
+        <item>Tiap 60 menit</item>
+    </string-array>
+</resources>
